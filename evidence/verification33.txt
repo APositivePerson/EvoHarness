@@ -1,0 +1,9 @@
+uncached paired simulations verified 6023
+{'arm': 'frozen', 'accepted': 0, 'nonroot_collection': 0, 'episodes': 0, 'natural': 122, 'old': 96, 'transfer': 139, 'probe': 181, 'post': 183, 'gain': 2}
+{'arm': 'online', 'accepted': 112, 'nonroot_collection': 135, 'episodes': 35840, 'natural': 128, 'old': 95, 'transfer': 143, 'probe': 182, 'post': 182, 'gain': 0}
+{'arm': 'static', 'accepted': 114, 'nonroot_collection': 0, 'episodes': 35840, 'natural': 123, 'old': 98, 'transfer': 139, 'probe': 183, 'post': 184, 'gain': 1}
+{'arm': 'random', 'accepted': 115, 'nonroot_collection': 132, 'episodes': 35840, 'natural': 124, 'old': 98, 'transfer': 136, 'probe': 187, 'post': 181, 'gain': -6}
+{'arm': 'no_behavior', 'accepted': 111, 'nonroot_collection': 135, 'episodes': 35840, 'natural': 126, 'old': 95, 'transfer': 141, 'probe': 182, 'post': 178, 'gain': -4}
+{'arm': 'no_guard', 'accepted': 160, 'nonroot_collection': 140, 'episodes': 35840, 'natural': 124, 'old': 98, 'transfer': 136, 'probe': 182, 'post': 185, 'gain': 3}
+{'arm': 'no_memory', 'accepted': 106, 'nonroot_collection': 135, 'episodes': 35840, 'natural': 126, 'old': 98, 'transfer': 141, 'probe': 179, 'post': 185, 'gain': 6}
+primary {'reference': 'frozen', 'delta_pp': -0.625, 'positive': 7, 'negative': 5, 'p_raw': 0.892578125}

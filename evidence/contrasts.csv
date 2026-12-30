@@ -1,0 +1,7 @@
+reference,delta_pp,positive,negative,p_raw
+frozen,-0.625,7,5,0.892578125
+static,-0.3125,7,8,1.0
+random,1.875,10,3,0.45263671875
+no_behavior,1.25,5,1,0.21875
+no_guard,-0.9375,4,5,0.6953125
+no_memory,-1.875,6,8,0.4130859375

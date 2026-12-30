@@ -1,0 +1,29 @@
+free disk GiB 2.1581344604492188
+root 0 6aba5aa16419
+root 1 700497a53590
+root 2 0a35e0820fc3
+PASS independent roots 3
+root 0 round 1 online accepted True
+root 0 round 2 online accepted False
+root 0 round 3 online accepted True
+root 1 round 1 online accepted True
+root 1 round 2 online accepted True
+root 1 round 3 online accepted False
+root 2 round 1 online accepted False
+root 2 round 2 online accepted True
+root 2 round 3 online accepted True
+locked 0
+locked 1
+locked 2
+scored 0
+scored 1
+scored 2
+uncached paired simulations verified 79
+{'arm': 'frozen', 'accepted': 0, 'nonroot_collection': 0, 'episodes': 0, 'natural': 4, 'old': 4, 'transfer': 5, 'probe': 5, 'post': 5, 'gain': 0}
+{'arm': 'online', 'accepted': 6, 'nonroot_collection': 5, 'episodes': 1152, 'natural': 3, 'old': 4, 'transfer': 5, 'probe': 5, 'post': 5, 'gain': 0}
+{'arm': 'static', 'accepted': 6, 'nonroot_collection': 0, 'episodes': 1152, 'natural': 4, 'old': 4, 'transfer': 5, 'probe': 5, 'post': 5, 'gain': 0}
+{'arm': 'random', 'accepted': 5, 'nonroot_collection': 4, 'episodes': 1152, 'natural': 4, 'old': 4, 'transfer': 4, 'probe': 5, 'post': 5, 'gain': 0}
+{'arm': 'no_behavior', 'accepted': 6, 'nonroot_collection': 5, 'episodes': 1152, 'natural': 3, 'old': 4, 'transfer': 5, 'probe': 5, 'post': 5, 'gain': 0}
+{'arm': 'no_guard', 'accepted': 9, 'nonroot_collection': 6, 'episodes': 1152, 'natural': 3, 'old': 4, 'transfer': 5, 'probe': 5, 'post': 5, 'gain': 0}
+{'arm': 'no_memory', 'accepted': 6, 'nonroot_collection': 5, 'episodes': 1152, 'natural': 4, 'old': 4, 'transfer': 5, 'probe': 5, 'post': 5, 'gain': 0}
+primary {'reference': 'frozen', 'delta_pp': 0.0, 'positive': 0, 'negative': 0, 'p_raw': 1.0}

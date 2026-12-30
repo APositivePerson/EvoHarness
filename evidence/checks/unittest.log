@@ -1,0 +1,8 @@
+test_changed_record_is_rejected (test_audit.Checks.test_changed_record_is_rejected) ... ok
+test_exact_p (test_audit.Checks.test_exact_p) ... ok
+test_improvement_lexicographic (test_audit.Checks.test_improvement_lexicographic) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.001s
+
+OK

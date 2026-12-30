@@ -1,0 +1,10 @@
+windows verified magni_train [1738, 20, 2] 117287a7bfc6
+windows verified magni_test [853, 20, 2] bf035522842a
+PASS 20 root manifests, 960 generation receipts, 3000 distinct IDs
+Paired query jobs 6023 online/static set changes 540 /640
+PASS roots.csv 140 rows
+PASS history.csv 1260 rows
+PASS metrics.csv 7 rows
+PASS contrasts.csv 6 rows
+Primary comparison {'reference': 'frozen', 'delta_pp': -0.625, 'positive': 7, 'negative': 5, 'p_raw': 0.892578125}
+PASS 707 uncached paired MuJoCo simulations (MAGNI only)

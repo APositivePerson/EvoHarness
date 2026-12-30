@@ -1,0 +1,23 @@
+<mujoco model="Atrium">
+<option timestep="0.005" integrator="implicitfast" />
+<visual><global azimuth="105" elevation="-58" /></visual>
+<worldbody>
+<light pos="3 1 6" dir="0 0 -1" />
+<geom name="floor" type="plane" size="8 8 .1" rgba=".67 .73 .78 1" />
+<geom name="corner" type="box" pos="0.3 -2.6 0.75" size="3.1 1.6 .75" rgba=".26 .36 .43 1" />
+<geom name="south" type="box" pos="1.8 1.15 0.5" size="4.7 .1 .5" />
+<geom name="east" type="box" pos="6.4 -1.6 0.5" size=".1 2.8 .5" />
+<geom name="west" type="box" pos="-2.8 -0.0 0.5" size=".1 1 .5" />
+<geom name="A" type="box" pos="4.15 -4.1 0.6" size=".65 .2 .6" rgba=".05 .55 .55 1" />
+<geom name="B" type="box" pos="5.65 -4.1 0.6" size=".65 .2 .6" rgba=".92 .43 .14 1" />
+<body name="base" pos="0 0 .099">
+<joint type="slide" axis="1 0 0" /><joint type="slide" axis="0 1 0" /><joint type="slide" axis="0 0 1" /><joint type="hinge" axis="0 0 1" />
+<geom type="box" size=".19 .14 .09" pos="0 0 .1" mass="5" rgba=".1 .23 .48 1" />
+<geom type="sphere" size=".045" pos=".14 0 .21" mass=".1" rgba="1 .85 .2 1" />
+<body pos="0 .17 0"><joint name="L" axis="0 1 0" /><geom type="cylinder" size=".1 .03" quat="1 1 0 0" mass=".4" /></body>
+<body pos="0 -.17 0"><joint name="R" axis="0 1 0" /><geom type="cylinder" size=".1 .03" quat="1 1 0 0" mass=".4" /></body>
+</body>
+<body name="guest" mocap="true" pos="-.87 0 .85"><geom type="capsule" size=".18 .62" rgba=".73 .22 .32 1" /></body>
+</worldbody>
+<actuator><velocity joint="L" kv="1" ctrlrange="-15 15" /><velocity joint="R" kv="1" ctrlrange="-15 15" /></actuator>
+</mujoco>

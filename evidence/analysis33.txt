@@ -1,0 +1,9 @@
+roots 20 windows 3000 changed unordered pools 540 of 640
+frozen [183 183 183 183 183 183 183 183 183] lesson repairs/losses 11 9
+online [183 184 185 184 185 186 186 185 185] lesson repairs/losses 8 8
+static [183 184 185 186 186 185 184 185 183] lesson repairs/losses 9 8
+random [183 184 186 188 187 187 188 188 189] lesson repairs/losses 7 13
+no_behavior [183 184 185 184 185 186 186 185 186] lesson repairs/losses 6 10
+no_guard [183 184 185 186 187 186 188 189 188] lesson repairs/losses 9 6
+no_memory [183 185 186 186 186 187 187 187 185] lesson repairs/losses 12 6
+monotone + gain 2

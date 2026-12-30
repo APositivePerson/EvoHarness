@@ -1,0 +1,9 @@
+windows verified magni_train [1738, 20, 2] 117287a7bfc6
+windows verified magni_test [853, 20, 2] bf035522842a
+Evidence directory runs/demo-396kdq3g
+G1  0512f499d3 -> 612fa02fa5  gate 2/3 -> 2/3  lost 0  PROMOTE 612fa02fa5
+G2  612fa02fa5 -> b7f8b02af1  gate 2/3 -> 2/3  lost 0  PROMOTE b7f8b02af1
+G3  b7f8b02af1 -> 4e6912fd89  gate 1/3 -> 1/3  lost 0  PROMOTE 4e6912fd89
+G0 held-out MAGNI joint success 4 / 8
+G3 held-out MAGNI joint success 5 / 8
+Demo only. Three CPU rounds, one root. Do not pool with formal data.

@@ -1,0 +1,26 @@
+{
+  "magni_train": [
+    [
+      1738,
+      20,
+      2
+    ],
+    "117287a7bfc6eb763d9749da243f376f6dfdde70c457f31c0b1f15c34cc89df9"
+  ],
+  "magni_test": [
+    [
+      853,
+      20,
+      2
+    ],
+    "bf035522842a12a90efd2cfd5cc018a6ac2d7470755ee988f879df0446feae35"
+  ],
+  "ethucy_test": [
+    [
+      2350,
+      20,
+      2
+    ],
+    "205ab3fcd9f1ced763c510e8d0877775d83f63ff066c445d449cfb834fff2953"
+  ]
+}
